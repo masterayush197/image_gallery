@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <div class="gallery">
+        <img src="./image1.jpg" onclick="openLightbox(this.src)" alt="Image 1">
+        <img src="./image2.jpg" onclick="openLightbox(this.src)" alt="Image 2">
+        <img src="./image1.jpg" onclick="openLightbox(this.src)" alt="Image 1">
+        <img src="./image2.jpg" onclick="openLightbox(this.src)" alt="Image 2">
+        <img src="./image1.jpg" onclick="openLightbox(this.src)" alt="Image 1">
+        <img src="./image2.jpg" onclick="openLightbox(this.src)" alt="Image 2">
+        <img src="./image1.jpg" onclick="openLightbox(this.src)" alt="Image 1">
+        <img src="./image2.jpg" onclick="openLightbox(this.src)" alt="Image 2">
+        <img src="./image1.jpg" onclick="openLightbox(this.src)" alt="Image 1">
+        <img src="./image2.jpg" onclick="openLightbox(this.src)" alt="Image 2">
+        <img src="./image1.jpg" onclick="openLightbox(this.src)" alt="Image 1">
+        <img src="./image2.jpg" onclick="openLightbox(this.src)" alt="Image 2">
+        <img src="./image1.jpg" onclick="openLightbox(this.src)" alt="Image 1">
+        <img src="./image2.jpg" onclick="openLightbox(this.src)" alt="Image 2">
+        <img src="./image1.jpg" onclick="openLightbox(this.src)" alt="Image 1">
+        <img src="./image2.jpg" onclick="openLightbox(this.src)" alt="Image 2">
+        <img src="./image1.jpg" onclick="openLightbox(this.src)" alt="Image 1">
+        <img src="./image2.jpg" onclick="openLightbox(this.src)" alt="Image 2">
+        <img src="./image3.jpg" onclick="openLightbox(this.src)" alt="Image 3">
+<img src="./image3.jpg" onclick="openLightbox(this.src)" alt="Image 3">
+<img src="./image3.jpg" onclick="openLightbox(this.src)" alt="Image 3">
+<img src="./image3.jpg" onclick="openLightbox(this.src)" alt="Image 3">
+<img src="./image3.jpg" onclick="openLightbox(this.src)" alt="Image 3">
+<img src="./image3.jpg" onclick="openLightbox(this.src)" alt="Image 3">
+<img src="./image3.jpg" onclick="openLightbox(this.src)" alt="Image 3">
+<img src="./image3.jpg" onclick="openLightbox(this.src)" alt="Image 3">
+<img src="./image3.jpg" onclick="openLightbox(this.src)" alt="Image 3">
+    </div>
+
+    <!-- Lightbox -->
+    <div id="lightbox" class="lightbox" onclick="closeLightbox()">
+        <span class="close">&times;</span>
+        <img id="lightbox-img" src="" alt="Expanded View">
+        <button class="nav prev" onclick="changeImage(-1, event)">&#10094;</button>
+        <button class="nav next" onclick="changeImage(1, event)">&#10095;</button>
+    </div>
+
+    <script src="script.js"></script>
+</body>
+</html>
